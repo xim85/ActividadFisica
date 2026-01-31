@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F5F5"
+    android:fitsSystemWindows="true">
+
+    <!-- ============================================================
+         TÍTULO DE LA PANTALLA
+         ============================================================ -->
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Registro de Actividad"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- ============================================================
+         CAMPO: NOMBRE DE LA ACTIVIDAD
+         ============================================================ -->
+    <EditText
+        android:id="@+id/etNombreActividad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nombre de la actividad (ej: Correr, Yoga...)"
+        android:inputType="text"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- ============================================================
+         CAMPO: DURACIÓN EN MINUTOS
+         ============================================================ -->
+    <EditText
+        android:id="@+id/etDuracion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Duración (minutos)"
+        android:inputType="number"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- ============================================================
+         SPINNER: TIPO DE ACTIVIDAD
+         ============================================================ -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tipo de actividad:"
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:layout_marginBottom="4dp"/>
+
+    <Spinner
+        android:id="@+id/spinnerTipo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- ============================================================
+         BOTÓN: GUARDAR ACTIVIDAD
+         ============================================================ -->
+    <Button
+        android:id="@+id/btnGuardar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Guardar Actividad"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- ============================================================
+         BOTÓN: INICIAR SESIÓN EN TIEMPO REAL
+         ============================================================ -->
+    <Button
+        android:id="@+id/btnIniciarSesion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Iniciar Sesión en Tiempo Real"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- ============================================================
+         TÍTULO DE LA LISTA DE SESIONES
+         ============================================================ -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sesiones registradas:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- ============================================================
+         RECYCLERVIEW: LISTA DE SESIONES
+         - layout_weight="1" hace que ocupe el espacio restante
+         ============================================================ -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvSesiones"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#FFFFFF"/>
+
+</LinearLayout>
